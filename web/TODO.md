@@ -5,8 +5,9 @@ Offene Aufgaben für die Kurvenbeck-Web-App. Reihenfolge ≈ Priorität.
 > **⏰ Wartung & Sicherheit (Stand 2026-11-09), Details HANDOFF.md §12:**
 > - [x] **Next-16-Update** erledigt 2026-12-07 (16.5.1, `proxy.ts`).
 > - [x] Nodemailer 9 → 10.1.4 (2026-12-07, PR #11, Testmail über Hostinger angekommen).
-> - [ ] Betreiber im Vercel-Dashboard: Firewall-Rate-Limit-Regel, `SMTP_PASSWORD` „Sensitive",
->       Skew Protection prüfen.
+> - [ ] **Beim nächsten Termin mit dem Kunden** (der Betreiber hat das Mail-Passwort nicht): im Vercel-Dashboard
+>       `SMTP_PASSWORD` als „Sensitive" markieren (Env-Variable neu speichern, dafür wird das Passwort gebraucht,
+>       danach Redeploy). Dabei auch: Firewall-Rate-Limit-Regel auf die Formular-Endpunkte, Skew Protection prüfen.
 > - [ ] GitHub: „Dependabot alerts/security updates" aktivieren; Major-PRs (`next-react`,
 >       `typescript`, `@types/node`) schließen.
 > - [x] 2026-11-09: Dependabot-PRs `minor-and-patch` + `supabase` gemergt (Icons 3.50, @supabase/ssr 0.12.7).

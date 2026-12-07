@@ -667,6 +667,6 @@ Middleware, Caching) prüfen, Admin-Login + Testbestellung klicken, dann live.
 - ✅ **Nodemailer 9 → 10.1.4** erledigt 2026-12-07 (Dependabot-PR #11): Typecheck + Build grün, `npm audit`
   0 Schwachstellen, Testmail über Hostinger-SMTP kam an (Absendername „Kurvenbeck Homepage", Umlaute ok).
 - Vercel-Dashboard (nur der Betreiber): Firewall-Rate-Limit-Regel auf die Formular-Endpunkte,
-  `SMTP_PASSWORD` als „Sensitive" markieren, Skew Protection prüfen.
+  `SMTP_PASSWORD` als „Sensitive" markieren (**wartet auf den Termin mit dem Kunden**, der Betreiber hat das Mail-Passwort nicht), Skew Protection prüfen.
 - Optional: Einwilligungs-Checkbox beim Backstube-Checkout.
 - Dependabot-PRs `next-react`, `typescript`, `@types/node` auf GitHub schließen (Major, nicht mergen).
