@@ -663,6 +663,7 @@ Middleware, Caching) prüfen, Admin-Login + Testbestellung klicken, dann live.
 **Noch offen:**
 - ✅ **Dependabot-PRs #6, #9, #10 erledigt 2026-12-07** (von Hand eingespielt): React/React-DOM 19.3.1, TypeScript 5.9.3,
   @types/node 22.20.7, supabase-js 2.120, tabler-icons 3.55. Typecheck, Build und lokaler Routen-Check grün, `npm audit` 0.
+- ✅ **Nodemailer 10.6.3 + @types 8.0.2** (Dependabot-PR #12, 2026-12-07): Typecheck, Build, `npm audit` 0, Mail-Smoke ok.
 - ✅ **Nodemailer 9 → 10.1.4** erledigt 2026-12-07 (Dependabot-PR #11): Typecheck + Build grün, `npm audit`
   0 Schwachstellen, Testmail über Hostinger-SMTP kam an (Absendername „Kurvenbeck Homepage", Umlaute ok).
 - Vercel-Dashboard (nur der Betreiber): Firewall-Rate-Limit-Regel auf die Formular-Endpunkte,
