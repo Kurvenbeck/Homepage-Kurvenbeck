@@ -4,7 +4,7 @@ Offene Aufgaben für die Kurvenbeck-Web-App. Reihenfolge ≈ Priorität.
 
 > **⏰ Wartung & Sicherheit (Stand 2026-11-09), Details HANDOFF.md §12:**
 > - [ ] **Mo 2026-12-07: Next-16-Update** (Next 15 Security-Support endet 2027-01-31).
-> - [ ] Nodemailer 9 → 10 (Major, npm audit high), danach Mailversand testen.
+> - [x] Nodemailer 9 → 10.1.4 (2026-12-07, PR #11, Testmail über Hostinger angekommen).
 > - [ ] Betreiber im Vercel-Dashboard: Firewall-Rate-Limit-Regel, `SMTP_PASSWORD` „Sensitive",
 >       Skew Protection prüfen.
 > - [ ] GitHub: „Dependabot alerts/security updates" aktivieren; Major-PRs (`next-react`,

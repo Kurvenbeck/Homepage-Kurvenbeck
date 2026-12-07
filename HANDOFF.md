@@ -657,8 +657,8 @@ PR `next-react` (Next 16.4.x, React 19.3.x) als Ausgangspunkt, Breaking Changes 
 Middleware, Caching) prüfen, Admin-Login + Testbestellung klicken, dann live.
 
 **Noch offen:**
-- **Nodemailer 9 → 10** (Major, `npm audit` high; Fix ab 10.4.0). Danach Mailversand testen
-  (Catering-Bestätigung, Backstube-Bestätigung über `lib/mail.ts`).
+- ✅ **Nodemailer 9 → 10.1.4** erledigt 2026-12-07 (Dependabot-PR #11): Typecheck + Build grün, `npm audit`
+  0 Schwachstellen, Testmail über Hostinger-SMTP kam an (Absendername „Kurvenbeck Homepage", Umlaute ok).
 - Vercel-Dashboard (nur der Betreiber): Firewall-Rate-Limit-Regel auf die Formular-Endpunkte,
   `SMTP_PASSWORD` als „Sensitive" markieren, Skew Protection prüfen.
 - Optional: Einwilligungs-Checkbox beim Backstube-Checkout.
