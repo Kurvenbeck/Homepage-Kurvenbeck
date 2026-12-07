@@ -3,7 +3,7 @@
 Offene Aufgaben für die Kurvenbeck-Web-App. Reihenfolge ≈ Priorität.
 
 > **⏰ Wartung & Sicherheit (Stand 2026-11-09), Details HANDOFF.md §12:**
-> - [ ] **Mo 2026-12-07: Next-16-Update** (Next 15 Security-Support endet 2027-01-31). Branch `next16`: lokal getestet, Vercel-Preview + Merge offen.
+> - [x] **Next-16-Update** erledigt 2026-12-07 (16.5.1, `proxy.ts`).
 > - [x] Nodemailer 9 → 10.1.4 (2026-12-07, PR #11, Testmail über Hostinger angekommen).
 > - [ ] Betreiber im Vercel-Dashboard: Firewall-Rate-Limit-Regel, `SMTP_PASSWORD` „Sensitive",
 >       Skew Protection prüfen.

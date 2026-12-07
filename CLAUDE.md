@@ -194,11 +194,15 @@ Dauerhafte Konventionen:
 
 ## Wartung & Sicherheit
 
+- ⚠️ **Lokal = Live-Daten (verbindlich):** `npm run dev`/`next start` und jeder Worktree nutzen über `web/.env.local` dieselbe
+  **Live-Supabase-Datenbank**. Was du lokal im Admin speicherst (Backtag, Speisekarte, Einstellungen) oder bestellst, gilt sofort
+  live (am 2026-12-07 hat ein lokaler Test die Backstube kurz öffentlich geöffnet). Vor jedem Klicktest dem Betreiber sagen,
+  was Live-Daten ändert, und danach zurückstellen. Testbestellungen sind echte Bestellungen und landen in den Statistiken.
 - Updates immer im **eigenen Git-Worktree** bauen, `tsc` + `build` grün, lokal klicken, erst nach
   Freigabe pushen (Push auf `main` deployt live). **Nicht deployen, während eine Bestellaktion läuft.**
 - Dependabot (`.github/dependabot.yml`): kein Auto-Merge, Major-Updates von Next/React/TypeScript/
   @types/node werden ignoriert und bewusst von Hand gemacht. Monatlicher Security-Check läuft als
-  Cloud-Routine (nur lesend). **Next 16 bis spätestens 2027-01-31** (Termin Mo 2026-12-07).
+  Cloud-Routine (nur lesend). **Next 16 ist seit 2026-12-07 live** (16.5.1, `proxy.ts` statt `middleware.ts`).
   Details/Stand: `HANDOFF.md` §12.
 - Backtag hat einen automatischen **Bestellschluss** (`backtag_deadline_at`, Berliner Zeit); der
   Betreiber trägt ihn pro Backtag im Admin ein.
