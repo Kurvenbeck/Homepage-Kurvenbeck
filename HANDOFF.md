@@ -651,6 +651,11 @@ Admin-Login), erst nach Freigabe pushen, dann Vercel-Deployment auf „Ready" un
 **Nicht deployen, während eine Bestellaktion läuft** (offene Seiten können sonst veraltete
 Server-Action-IDs haben → Bestell-Button hängt).
 
+**🔧 Next 16 in Arbeit (Branch `next16`, Stand 2026-12-07):** Next 16.5.1 (Turbopack), `middleware.ts` → `proxy.ts`
+(Funktion `proxy`), `tsconfig.json` von Next angepasst. `tsc` + Build grün, lokal inkl. Admin-Login, Backstube,
+Biergarten geklickt (alles ok). Nächste Stufe: Vercel-Preview prüfen, dann Merge auf `main` (nicht während Bestellaktion).
+`next lint` entfällt in Next 16 (Skript war nur Platzhalter).
+
 **⏰ Fester Termin — Mo 2026-12-07 (Kalendereintrag):** Update auf **Next 16** planen. Next 15 ist
 „Maintenance LTS", Security-Releases nur noch bis **2027-01-31**. Vorgehen: eigener Branch, Dependabot-
 PR `next-react` (Next 16.4.x, React 19.3.x) als Ausgangspunkt, Breaking Changes (Server Actions,
